@@ -1,0 +1,26 @@
+body{
+    width: 900%;
+    margin: 0px auto;
+    border: 1px solid black ;
+    
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-weight: bold;
+    font-style: italic;
+    margin: 0px;
+    background-color: lightgray;
+
+}
+
+header,main,footer{
+    border: 1px solid black;
+}
+
+aside {
+    border: 2px solid red;
+    padding: 10px 20px 30px 40px;
+    margin: 20px;   
+}
